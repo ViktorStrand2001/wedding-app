@@ -1,10 +1,12 @@
-import Home from "./pages/home";
+import Home from "./pages/Home";
 import Info from "./pages/Info";
 import Navbar from "./components/Navbar";
+import Kuvert from "./pages/Kuvert";
 
 function App() {
   return (
     <div className="relative min-h-screen w-full bg-[#f5efe8]">
+      <Kuvert />
       <div className="relative inset-0 z-0">
         <Home />
 
