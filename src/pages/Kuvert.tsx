@@ -9,7 +9,7 @@ export default function Kuvert() {
         className="max-h-[60vh] w-auto max-w-[80vw] object-contain"
       />
 
-      <OpenButton />
+      <OpenButton id="first-look" />
     </div>
   );
 }
