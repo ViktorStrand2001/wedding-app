@@ -1,17 +1,20 @@
+import Home from "./pages/home";
+import Info from "./pages/Info";
+import Navbar from "./components/Navbar";
+
 function App() {
   return (
-    <>
-      <div className="h-screen flex items-center justify-center bg-[#f5efe8]">
-        <div className="text-slate-900">
-          <h1 className="text-3xl font-semibold">Save the date</h1>
-          <p className="mt-4 text-lg">Ida & Viktor</p>
-          <p className="mt-2 text-sm text-slate-500">7 Augusti 2027</p>
+    <div className="relative min-h-screen w-full bg-[#f5efe8]">
+      <div className="relative inset-0 z-0">
+        <Home />
+
+        <div className="relative z-50 -mt-[104px] w-full sticky top-0">
+          <Navbar />
         </div>
+
+        <Info />
       </div>
-      <div>
-        
-      </div>
-    </>
+    </div>
   );
 }
 
