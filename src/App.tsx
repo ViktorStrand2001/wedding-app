@@ -1,6 +1,6 @@
 import ImageOfUs from "./pages/ImageOfUs";
 import Info from "./pages/Info";
-import Navbar from "./components/Navbar";
+import Navbar from "./components/navbar";
 import Kuvert from "./pages/Kuvert";
 import FirstLook from "./pages/FirstLook";
 import CountDown from "./pages/CountDown";
@@ -10,7 +10,7 @@ function App() {
     <div className="relative min-h-screen w-full bg-[#f5efe8]">
       <Kuvert />
       <FirstLook />
-      <div className="z-50 -mt-26 w-full sticky top-0">
+      <div className="sticky top-0 z-50 -mt-20 w-full">
         <Navbar />
       </div>
       <div className="relative inset-0 z-0">
