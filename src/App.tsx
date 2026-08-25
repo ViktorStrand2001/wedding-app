@@ -1,6 +1,6 @@
 import ImageOfUs from "./pages/ImageOfUs";
 import Info from "./pages/Info";
-import Navbar from "./components/Navbar";
+import Navbar from "./components/navbar";
 import Kuvert from "./pages/Kuvert";
 import FirstLook from "./pages/FirstLook";
 import CountDown from "./pages/CountDown";

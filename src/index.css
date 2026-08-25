@@ -3,3 +3,10 @@
 html {
   scroll-behavior: smooth;
 }
+
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: hidden;
+}
