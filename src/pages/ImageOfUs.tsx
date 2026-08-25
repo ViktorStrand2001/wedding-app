@@ -1,7 +1,7 @@
 export default function home() {
   return (
     <div>
-      <div id="ImageOfUs" className="relative h-screen w-full bg-[#f5efe8]">
+      <div id="ImageOfUs" className="relative h-screen w-screen bg-[#f5efe8]">
         <img
           src="/image.jpg"
           alt="Wedding"

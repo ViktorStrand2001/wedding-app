@@ -22,7 +22,7 @@ export default function CountDown() {
   return (
     <div
       id="countdown"
-      className="flex h-screen w-full flex-col items-center justify-center gap-6 bg-[#f5efe8] px-6 text-center"
+      className="flex h-screen w-screen flex-col items-center justify-center gap-6 bg-[#f5efe8] px-6 text-center"
     >
       <h1 className="font-['Great_Vibes'] text-5xl text-[#3f302b]">
         Nedräkning
