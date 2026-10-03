@@ -42,12 +42,12 @@ export default function Program() {
       id="program"
       className="flex min-h-screen w-full items-center justify-center bg-[#f5efe8] px-6 py-24 text-[#3f302b]"
     >
-      <div className="w-full max-w-[430px] flex flex-col items-center text-center  gap-6">
+      <div className="w-full max-w-107.5 flex flex-col items-center text-center  gap-6">
         <h2 className="mt-3 font-['Great_Vibes'] text-6xl text-[#3f302b]">
           Dagens program
         </h2>
         <div className="relative w-full">
-          <div className="absolute left-[60px] top-0 h-full w-px bg-[#cdb9aa]" />
+          <div className="absolute left-15 top-0 h-full w-px bg-[#cdb9aa]" />
 
           {programItems.map((item) => (
             <div
