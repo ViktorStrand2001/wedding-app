@@ -42,36 +42,39 @@ export default function Program() {
       id="program"
       className="flex min-h-screen w-full items-center justify-center bg-[#f5efe8] px-6 py-24 text-[#3f302b]"
     >
-      <div className="w-full max-w-[430px]">
-        <div className="relative ml-[56px]">
-          <div className="absolute left-0 top-0 h-full w-px bg-[#cdb9aa]" />
+      <div className="w-full max-w-[430px] flex flex-col items-center text-center  gap-6">
+        <h2 className="mt-3 font-['Great_Vibes'] text-6xl text-[#3f302b]">
+          Dagens program
+        </h2>
+        <div className="relative w-full">
+          <div className="absolute left-[60px] top-0 h-full w-px bg-[#cdb9aa]" />
 
           {programItems.map((item) => (
             <div
               key={item.time}
-              className="relative grid grid-cols-[68px_1fr] items-start gap-4 py-3"
+              className="relative grid grid-cols-[52px_minmax(0,1fr)_52px] items-start gap-2 py-3"
             >
-              <p className="pt-1 text-right font-['Cormorant_Garamond'] text-[0.9rem] uppercase tracking-[0.12em] text-[#3f302b]">
+              <p className="pt-1 text-center font-['Cormorant_Garamond'] text-[0.9rem] uppercase tracking-[0.12em] text-[#3f302b]">
                 {item.time}
               </p>
 
-              <div className="flex flex-col justify-center">
-                <p className="font-['Cormorant_Garamond'] text-[1.1rem] uppercase tracking-[0.08em] text-[#3f302b] md:text-[1.25rem]">
+              <div className="flex min-w-0 flex-col items-center text-center">
+                <p className="w-full font-['Cormorant_Garamond'] text-[1.1rem] uppercase tracking-[0.08em] text-[#3f302b] md:text-[1.25rem]">
                   {item.title}
                 </p>
                 {item.subtitle && (
-                  <div className="mt-1">
+                  <div className="mt-1 w-full text-center">
                     {item.mapUrl ? (
                       <a
                         href={item.mapUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="font-['Cormorant_Garamond'] text-[0.85rem] italic leading-snug tracking-[0.02em] text-[#7b665d] underline decoration-[#7b665d]/60 underline-offset-4 transition-opacity hover:opacity-70"
+                        className="block font-['Cormorant_Garamond'] text-[0.85rem] italic leading-snug tracking-[0.02em] text-[#7b665d] underline decoration-[#7b665d]/60 underline-offset-4 transition-opacity hover:opacity-70"
                       >
                         {item.subtitle}
                       </a>
                     ) : (
-                      <p className="font-['Cormorant_Garamond'] text-[0.85rem] italic leading-snug tracking-[0.02em] text-[#7b665d]">
+                      <p className="w-full font-['Cormorant_Garamond'] text-[0.85rem] italic leading-snug tracking-[0.02em] text-[#7b665d]">
                         {item.subtitle}
                       </p>
                     )}

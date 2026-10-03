@@ -1,10 +1,13 @@
 import ImageOfUs from "./pages/ImageOfUs";
-import Info from "./pages/InfoVigsel";
+import InfoVigsel from "./pages/InfoVigsel";
 import Navbar from "./components/navbar";
 import Kuvert from "./pages/Kuvert";
 import FirstLook from "./pages/FirstLook";
+import InfoMiddag from "./pages/InfoMiddag";
 import CountDown from "./pages/CountDown";
 import Program from "./pages/Program";
+import Infoklädkod from "./pages/Infoklädkod";
+import Osa from "./pages/Osa";
 
 function App() {
   return (
@@ -18,8 +21,11 @@ function App() {
         <CountDown />
         <ImageOfUs />
 
-        <Info />
+        <InfoVigsel />
+        <InfoMiddag />
+        <Infoklädkod/>
         <Program />
+        <Osa />
       </div>
     </div>
   );

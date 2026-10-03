@@ -9,7 +9,7 @@ export default function Info() {
           Praktisk information
         </p>
         <h2 className="mt-3 font-['Great_Vibes'] text-6xl text-[#3f302b]">
-          Vår bröllopsdag
+          Vigsel
         </h2>
 
         <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
