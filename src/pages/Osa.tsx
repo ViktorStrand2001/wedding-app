@@ -14,8 +14,7 @@ export default function Osa() {
 
         <p className="mx-auto mt-8 max-w-2xl font-['Cormorant_Garamond'] text-xl leading-relaxed">
           Vi blir glada om du meddelar om du har möjlighet att komma. Om du
-          behöver specialkost eller har någon allergi, berätta det gärna
-          samtidigt.
+          behöver specialkost eller har någon allergi, meddela oss.
         </p>
 
         <div className="mx-auto mt-8 max-w-xl border-t border-[#cdb9aa] pt-5">
