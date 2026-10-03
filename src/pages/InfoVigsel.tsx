@@ -9,10 +9,10 @@ export default function Info() {
           Praktisk information
         </p>
         <h2 className="mt-3 font-['Great_Vibes'] text-6xl text-[#3f302b]">
-          Vår stora dag
+          Vår bröllopsdag
         </h2>
 
-        <div className="mt-10 grid gap-8 md:grid-cols-2">
+        <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
           <div className="border-t border-[#cdb9aa] pt-5">
             <p className="font-['Cormorant_Garamond'] text-sm uppercase tracking-[0.2em] text-[#8b6f61]">
               Datum
@@ -21,8 +21,16 @@ export default function Info() {
               7 augusti 2027
             </p>
           </div>
-
           <div className="border-t border-[#cdb9aa] pt-5">
+            <p className="font-['Cormorant_Garamond'] text-sm uppercase tracking-[0.2em] text-[#8b6f61]">
+              Tid
+            </p>
+            <p className="mt-2 font-['Cormorant_Garamond'] text-2xl">
+              kl. 15:00
+            </p>
+          </div>
+
+          <div className="border-t border-[#cdb9aa] pt-5 md:col-span-2">
             <p className="font-['Cormorant_Garamond'] text-sm uppercase tracking-[0.2em] text-[#8b6f61]">
               Plats
             </p>

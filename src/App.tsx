@@ -1,9 +1,10 @@
 import ImageOfUs from "./pages/ImageOfUs";
-import Info from "./pages/Info";
+import Info from "./pages/InfoVigsel";
 import Navbar from "./components/navbar";
 import Kuvert from "./pages/Kuvert";
 import FirstLook from "./pages/FirstLook";
 import CountDown from "./pages/CountDown";
+import Program from "./pages/Program";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
         <ImageOfUs />
 
         <Info />
+        <Program />
       </div>
     </div>
   );
