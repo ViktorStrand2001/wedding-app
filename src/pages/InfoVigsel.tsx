@@ -52,7 +52,7 @@ export default function Info() {
             className="h-64 w-full max-w-2xl rounded-sm border-0 shadow-[0_12px_30px_rgba(63,48,43,0.15)]"
           />
           <a
-            href="https://www.google.com/maps/search/?api=1&query=Bröllopsvägen+12+Stockholm"
+            href="https://maps.app.goo.gl/8mvogtc655x85yyQ7"
             target="_blank"
             rel="noreferrer"
             className="mt-5 font-['Cormorant_Garamond'] text-lg underline underline-offset-4 transition-opacity hover:opacity-60"
