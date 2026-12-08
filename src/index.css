@@ -199,6 +199,35 @@ section[id],
   }
 }
 
+@media (max-width: 639px) {
+  .countdown-units {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+  }
+
+  .countdown-unit {
+    border: 0;
+    border-right: 1px solid rgb(205 185 170 / 65%);
+    border-radius: 0;
+    background: transparent;
+    padding: 0.45rem 0.15rem;
+    box-shadow: none;
+  }
+
+  .countdown-unit:last-child {
+    border-right: 0;
+  }
+
+  .countdown-unit > p:first-child {
+    font-size: clamp(1.35rem, 6vw, 1.7rem);
+    line-height: 1.1;
+  }
+
+  .countdown-unit > p:last-child {
+    font-size: clamp(0.72rem, 3.2vw, 0.9rem);
+  }
+}
+
 @media (max-width: 420px) {
   .program-item {
     grid-template-columns: 2.6rem minmax(0, 1fr);
