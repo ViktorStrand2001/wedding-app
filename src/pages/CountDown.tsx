@@ -13,28 +13,30 @@ export default function CountDown() {
 
   if (timeLeft.total <= 0) {
     return (
-      <p className="font-['Cormorant_Garamond'] text-2xl text-[#3f302b]">
-        Idag är det vår bröllopsdag!
-      </p>
+      <div
+        id="countdown"
+        className="wedding-section countdown-section flex min-h-screen items-center justify-center px-6 py-24 text-center"
+      >
+        <p className="section-title">Idag är vår bröllopsdag!</p>
+      </div>
     );
   }
 
   return (
     <div
       id="countdown"
-      className="flex h-screen w-full flex-col items-center justify-center gap-6 bg-[#f5efe8] px-6 text-center"
+      className="wedding-section countdown-section flex min-h-screen w-full flex-col items-center justify-center px-6 py-24 text-center"
     >
-      <h1 className="font-['Great_Vibes'] text-5xl text-[#3f302b]">
-        Nedräkning
-      </h1>
-      <p className="font-['Cormorant_Garamond'] text-2xl text-[#3f302b]">
-        Nedräkning till vår bröllopsdag:
-      </p>
-      <div className="flex flex-wrap justify-center text-center text-[#3f302b]">
-        <TimeUnit value={timeLeft.days} label="dagar" />
-        <TimeUnit value={timeLeft.hours} label="timmar" />
-        <TimeUnit value={timeLeft.minutes} label="minuter" />
-        <TimeUnit value={timeLeft.seconds} label="sekunder" />
+      <div className="countdown-content">
+        <p className="section-eyebrow">7 augusti 2027</p>
+        <h1 className="section-title mt-3">Nedräkning</h1>
+        
+        <div className="countdown-units mt-9">
+          <TimeUnit value={timeLeft.days} label="dagar" />
+          <TimeUnit value={timeLeft.hours} label="timmar" />
+          <TimeUnit value={timeLeft.minutes} label="minuter" />
+          <TimeUnit value={timeLeft.seconds} label="sekunder" />
+        </div>
       </div>
     </div>
   );
@@ -42,11 +44,13 @@ export default function CountDown() {
 
 function TimeUnit({ value, label }: { value: number; label: string }) {
   return (
-    <div className="min-w-20">
-      <p className="font-['Cormorant_Garamond'] text-4xl font-semibold">
+    <div className="countdown-unit">
+      <p className="font-['Cormorant_Garamond'] text-3xl font-medium sm:text-4xl">
         {String(value).padStart(2, "0")}
       </p>
-      <p className="font-['Cormorant_Garamond'] text-lg">{label}</p>
+      <p className="mt-1 font-['Cormorant_Garamond'] text-base text-[#806b60] sm:text-lg">
+        {label}
+      </p>
     </div>
   );
 }

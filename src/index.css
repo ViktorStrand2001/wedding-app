@@ -4,6 +4,167 @@ html {
   scroll-behavior: smooth;
 }
 
+body {
+  color: #3f302b;
+  background: #f5efe8;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+section[id],
+#countdown {
+  scroll-margin-top: 5rem;
+}
+
+.wedding-section {
+  background: #f8f4ee;
+}
+
+.wedding-section--alternate {
+  background: #f1e9df;
+}
+
+.section-inner {
+  width: min(100%, 56rem);
+  margin-inline: auto;
+}
+
+.section-eyebrow {
+  color: #8b6f61;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.section-title {
+  color: #3f302b;
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(3rem, 7vw, 4.25rem);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.section-description {
+  color: #6f5c52;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1.1rem, 2.4vw, 1.35rem);
+  line-height: 1.65;
+}
+
+.info-card {
+  border: 1px solid rgb(205 185 170 / 55%);
+  border-radius: 1rem;
+  background: rgb(255 253 250 / 72%);
+  padding: 1.4rem 1.5rem;
+  box-shadow: 0 8px 26px rgb(63 48 43 / 5%);
+}
+
+.map-frame {
+  overflow: hidden;
+  border-radius: 1rem;
+  box-shadow: 0 12px 30px rgb(63 48 43 / 12%);
+}
+
+.text-link {
+  color: #76594d;
+  text-decoration: underline;
+  text-decoration-color: #cdb9aa;
+  text-underline-offset: 0.28em;
+  transition: color 180ms ease, text-decoration-color 180ms ease;
+}
+
+.text-link:hover {
+  color: #3f302b;
+  text-decoration-color: #8b6f61;
+}
+
+.countdown-section {
+  background:
+    radial-gradient(ellipse at 50% 40%, rgb(255 253 250 / 78%), transparent 58%),
+    #f5efe8;
+}
+
+.countdown-content {
+  width: min(100%, 42rem);
+}
+
+.countdown-units {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.countdown-unit {
+  border: 1px solid rgb(205 185 170 / 55%);
+  border-radius: 0.9rem;
+  background: rgb(255 253 250 / 72%);
+  padding: 1rem 0.65rem;
+}
+
+.program-list {
+  position: relative;
+  max-width: 42rem;
+  text-align: left;
+}
+
+.program-line {
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 3.8rem;
+  width: 1px;
+  background: #d7c5b7;
+}
+
+.program-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.program-time {
+  position: relative;
+  z-index: 1;
+  width: fit-content;
+  align-self: start;
+  border-radius: 999px;
+  background: #f8f4ee;
+  padding-top: 0.18rem;
+  color: #76594d;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.program-event {
+  min-width: 0;
+  border-bottom: 1px solid rgb(205 185 170 / 42%);
+  padding-bottom: 0.9rem;
+}
+
+.program-item:last-child .program-event {
+  border-bottom: 0;
+}
+
+.program-description {
+  color: #806b60;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.wedding-photo {
+  background:
+    linear-gradient(180deg, #f1e9df, #f8f4ee 18%, #f8f4ee 82%, #f1e9df);
+}
+
 .first-look-image {
   -webkit-mask-image:
     linear-gradient(to right, transparent, #000 4%, #000 96%, transparent),
@@ -25,6 +186,32 @@ html {
 
 .invitation-reveal #first-look img {
   animation: invitation-arrive 900ms cubic-bezier(0.2, 0.7, 0.25, 1) both;
+}
+
+@media (min-width: 640px) {
+  .countdown-units {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .countdown-unit {
+    padding: 1.25rem 0.75rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .program-item {
+    grid-template-columns: 2.6rem minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .program-line {
+    left: 3.25rem;
+  }
+
+  .info-card {
+    padding: 1.2rem 1rem;
+  }
 }
 
 .scroll-cue svg {

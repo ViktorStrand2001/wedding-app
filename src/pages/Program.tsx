@@ -40,41 +40,42 @@ export default function Program() {
   return (
     <section
       id="program"
-      className="flex min-h-screen w-full items-center justify-center bg-[#f5efe8] px-6 py-24 text-[#3f302b]"
+      className="wedding-section w-full px-6 py-20 text-[#3f302b] sm:py-24"
     >
-      <div className="w-full max-w-107.5 flex flex-col items-center text-center  gap-6">
-        <h2 className="mt-3 font-['Great_Vibes'] text-6xl text-[#3f302b]">
+      <div className="section-inner flex flex-col items-center text-center">
+        <p className="section-eyebrow">Lördag 7 augusti</p>
+        <h2 className="section-title mt-2">
           Dagens program
         </h2>
-        <div className="relative w-full">
-          <div className="absolute left-15 top-0 h-full w-px bg-[#cdb9aa]" />
+        <div className="program-list mt-10 w-full">
+          <div className="program-line" />
 
           {programItems.map((item) => (
             <div
               key={item.time}
-              className="relative grid grid-cols-[52px_minmax(0,1fr)_52px] items-start gap-2 py-3"
+              className="program-item"
             >
-              <p className="pt-1 text-center font-['Cormorant_Garamond'] text-[0.9rem] uppercase tracking-[0.12em] text-[#3f302b]">
+              <p className="program-time">
                 {item.time}
               </p>
 
-              <div className="flex min-w-0 flex-col items-center text-center">
-                <p className="w-full font-['Cormorant_Garamond'] text-[1.1rem] uppercase tracking-[0.08em] text-[#3f302b] md:text-[1.25rem]">
+              <div className="program-event">
+                <p className="font-['Cormorant_Garamond'] text-lg uppercase tracking-[0.08em] text-[#3f302b] sm:text-xl">
                   {item.title}
                 </p>
                 {item.subtitle && (
-                  <div className="mt-1 w-full text-center">
+                  <div className="mt-1">
                     {item.mapUrl ? (
                       <a
                         href={item.mapUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="block font-['Cormorant_Garamond'] text-[0.85rem] italic leading-snug tracking-[0.02em] text-[#7b665d] underline decoration-[#7b665d]/60 underline-offset-4 transition-opacity hover:opacity-70"
+                        className="program-description underline decoration-[#cdb9aa] underline-offset-4 transition-opacity hover:opacity-70"
                       >
                         {item.subtitle}
                       </a>
                     ) : (
-                      <p className="w-full font-['Cormorant_Garamond'] text-[0.85rem] italic leading-snug tracking-[0.02em] text-[#7b665d]">
+                      <p className="program-description">
                         {item.subtitle}
                       </p>
                     )}

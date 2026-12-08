@@ -3,7 +3,7 @@ export default function home() {
     <div>
       <div
         id="ImageOfUs"
-        className="relative flex h-screen w-full items-center justify-center overflow-hidden bg-[#f5efe8]"
+        className="wedding-photo relative flex h-screen w-full items-center justify-center overflow-hidden bg-[#f5efe8]"
       >
         <img
           src="/image.jpg"
