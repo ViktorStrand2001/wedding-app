@@ -1,7 +1,7 @@
 export default function InfoMiddag() {
   return (
     <div
-      id="info"
+      id="middag"
       className="flex min-h-screen w-full flex-col items-center justify-center bg-[#f5efe8] px-6 py-24 text-[#3f302b]"
     >
       <div className="w-full max-w-4xl text-center">
@@ -10,7 +10,7 @@ export default function InfoMiddag() {
         </h2>
 
         <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
-          <div className="border-t border-[#cdb9aa] pt-5">
+          <div className="border-t border-[#cdb9aa] pt-5 md:col-span-2">
             <p className="font-['Cormorant_Garamond'] text-sm uppercase tracking-[0.2em] text-[#8b6f61]">
               Tid
             </p>

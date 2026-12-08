@@ -3,3 +3,53 @@
 html {
   scroll-behavior: smooth;
 }
+
+.first-look-image {
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, #000 4%, #000 96%, transparent),
+    linear-gradient(to bottom, transparent, #000 4%, #000 96%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, #000 4%, #000 96%, transparent),
+    linear-gradient(to bottom, transparent, #000 4%, #000 96%, transparent);
+  mask-composite: intersect;
+}
+
+.envelope-image {
+  transform-origin: 50% 16%;
+}
+
+.envelope-image.is-opening {
+  animation: envelope-zoom-in 1.2s cubic-bezier(0.45, 0, 0.85, 0.35) forwards;
+}
+
+.invitation-reveal #first-look img {
+  animation: invitation-arrive 900ms cubic-bezier(0.2, 0.7, 0.25, 1) both;
+}
+
+@keyframes envelope-zoom-in {
+  to {
+    opacity: 0;
+    transform: scale(7);
+  }
+}
+
+@keyframes invitation-arrive {
+  from {
+    filter: blur(4px);
+    opacity: 0.6;
+    transform: scale(1.12);
+  }
+  to {
+    filter: blur(0);
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .envelope-image.is-opening,
+  .invitation-reveal #first-look img {
+    animation: none;
+  }
+}
