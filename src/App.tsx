@@ -25,8 +25,7 @@ function App() {
       }
 
       const bounds = countdown.getBoundingClientRect();
-      const countdownCenter = bounds.top + bounds.height / 2;
-      setIsNavbarVisible(countdownCenter <= window.innerHeight / 2);
+      setIsNavbarVisible(bounds.top <= 0);
     }
 
     updateNavbarVisibility();

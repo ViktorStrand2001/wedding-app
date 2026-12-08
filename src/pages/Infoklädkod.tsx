@@ -10,8 +10,15 @@ export default function Infoklädkod() {
           Klädkod
         </h2>
 
-        <div className="info-card mx-auto mt-8 max-w-md">
-          <p className="font-['Cormorant_Garamond'] text-3xl">Kavaj</p>
+        <div className="mx-auto mt-7 max-w-2xl px-2">
+          <p className="font-['Cormorant_Garamond'] text-2xl leading-relaxed text-[#6f5c52] sm:text-3xl">
+            Mörk kostym.
+          </p>
+        </div>
+        <div className="mx-auto mt-7 max-w-2xl px-2">
+          <p className="font-['Cormorant_Garamond'] text-2xl leading-relaxed text-[#6f5c52] sm:text-3xl">
+            För er som bär klänning ser vi gärna klara pastellfärger.
+          </p>
         </div>
       </div>
     </section>
