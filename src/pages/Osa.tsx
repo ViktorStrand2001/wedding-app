@@ -22,7 +22,7 @@ export default function Osa() {
             Svara senast
           </p>
           <p className="mt-2 font-['Cormorant_Garamond'] text-2xl">
-            30 juni 2027
+            20 juni 2027
           </p>
         </div>
 
