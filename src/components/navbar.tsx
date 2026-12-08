@@ -13,20 +13,24 @@ function flashLink(event: MouseEvent<HTMLAnchorElement>) {
   );
 }
 
-export default function Navbar() {
+export default function Navbar({ isVisible }: { isVisible: boolean }) {
   return (
-    <nav className="flex h-20 w-full items-center justify-center bg-[#f5efe8]/95 px-6 text-center font-['Cormorant_Garamond'] text-lg text-[#3f302b] shadow-[0_4px_20px_rgba(63,48,43,0.12)] backdrop-blur-sm">
-      <div className="mx-auto flex w-full max-w-3xl flex-wrap items-center justify-center gap-x-8 gap-y-3">
-        <a href="#first-look" onClick={flashLink} className="transition-[color,text-shadow] duration-200 hover:text-[#8b6f61] hover:[text-shadow:0_0_8px_rgba(139,111,97,0.55)]">
+    <nav
+      aria-label="Huvudmeny"
+      aria-hidden={!isVisible}
+      className={`mx-auto flex h-14 w-fit max-w-[calc(100%-2rem)] items-center justify-center rounded-full border border-[#cdb9aa]/70 bg-[#fbf8f3]/95 px-2 text-center font-['Cormorant_Garamond'] text-base text-[#3f302b] shadow-[0_8px_24px_rgba(63,48,43,0.14)] backdrop-blur-md transition-[opacity,transform] duration-300 ease-out sm:px-3 sm:text-lg ${isVisible ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-3 opacity-0"}`}
+    >
+      <div className="flex items-center justify-center gap-0.5 sm:gap-1">
+        <a href="#first-look" tabIndex={isVisible ? 0 : -1} onClick={flashLink} className="whitespace-nowrap rounded-full px-3 py-2 transition-colors duration-200 hover:bg-[#eee3d8] hover:text-[#8b6f61] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8b6f61]">
           Start
         </a>
-        <a href="#info" onClick={flashLink} className="transition-[color,text-shadow] duration-200 hover:text-[#8b6f61] hover:[text-shadow:0_0_8px_rgba(139,111,97,0.55)]">
+        <a href="#info" tabIndex={isVisible ? 0 : -1} onClick={flashLink} className="whitespace-nowrap rounded-full px-3 py-2 transition-colors duration-200 hover:bg-[#eee3d8] hover:text-[#8b6f61] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8b6f61]">
           Information
         </a>
-        <a href="#program" onClick={flashLink} className="transition-[color,text-shadow] duration-200 hover:text-[#8b6f61] hover:[text-shadow:0_0_8px_rgba(139,111,97,0.55)]">
+        <a href="#program" tabIndex={isVisible ? 0 : -1} onClick={flashLink} className="whitespace-nowrap rounded-full px-3 py-2 transition-colors duration-200 hover:bg-[#eee3d8] hover:text-[#8b6f61] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8b6f61]">
           Program
         </a>
-        <a href="#osa" onClick={flashLink} className="transition-[color,text-shadow] duration-200 hover:text-[#8b6f61] hover:[text-shadow:0_0_8px_rgba(139,111,97,0.55)]">
+        <a href="#osa" tabIndex={isVisible ? 0 : -1} onClick={flashLink} className="whitespace-nowrap rounded-full px-3 py-2 transition-colors duration-200 hover:bg-[#eee3d8] hover:text-[#8b6f61] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8b6f61]">
           OSA
         </a>
       </div>
